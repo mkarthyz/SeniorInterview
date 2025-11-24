@@ -1,0 +1,2318 @@
+{
+  "hotels" : [
+    {
+      "discountMessage" : "Save 15%",
+      "latitude" : "37.785856",
+      "isSponsoredListing" : true,
+      "fallbackImage" : "/hotels/1000000/450000/444700/444672/5152a6d5_t.jpg",
+      "largeThumbnailUrl" : "/hotels/1000000/450000/444700/444672/5152a6d5_d.jpg",
+      "proximityDistanceInKiloMeters" : "1.059",
+      "reviewTotal" : "2145",
+      "proximityDistanceInMiles" : "0.6581727781230577",
+      "hotelGuestRating" : "3.0",
+      "stateProvinceCode" : "CA",
+      "roomsLeftAtThisRate" : "3",
+      "distanceUnit" : "Miles",
+      "isDudley" : false,
+      "localizedHotelName" : "Monarch Hotel",
+      "rateCurrencyCode" : "USD",
+      "clickTrackingRedirectUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdClickRedirect?trackingData=Cmp-IU16gQxFt6YnHRl6eQE78v/tlEM0L0Q7s3lvJiyReaL+ZzwidMEBBng8rV3sNLVdec1vByb6DBAc9WeG9GsI3ZBP4xuDgoAdVUfptFdnR5pQL/mBKa7YZjXdgyiQemAjba6QllCP+uewcopvIQNc9eGT70u+Q2keLRoplAn2IaqP0NSIXyRgAHHf+OI7fPVXIAhjjwmQAAJ8XiEpOSLlPTWebZo68vydQidEry0UEFStY1M3ghsNwV7/iT46M3Tbr+nZJo8QQGzjKTv0P41VSYgEXumOcLOjMBp1tAMcBezxB5xMzqIY51Ws2xXaJPkoK7+bGT/ZgitoHKUgotdn4FhwMLOR/KQ7gcS7x8VhY3duz2dnXzRlzwBNnxJLdYyF8itSTKvUB1dh09iDEG93uhf8wQowMgeKGwG/FnELNM/TCML4oUgP7oSR/Jk0RF4G4bf6obOBxf1YzLmk+52yNIQl/AehpeIjclqEuC4o+v3z0VbGUtEMnpoauu57BYIBDZHuLWXKEwiw8Y7qXc//TFNJIbOhWK5pXOdRz67X5jRVAg0Fu6TG8Beiv3OjTsKglVT7jVyTEUyTqk0oS+jzH65qW+MXZhLGqcSoF0orS7UMoYp/g2D+FPflJiHbpIj/wEQZZ11ncfn+dlnCZbzla8Om2mzXRxJUA2JOoknn/DgsnEUcvJl4sbedRJ+UCI6P8xEn4fQGWf1B6dfyOTT/gjF5i5bj47aLgtf25E9bQMm6aUKE5S9R4wCh5FxlzNfjUja6prgbOp32e6hO1AOhn43sbpcP2EAS3GOHDTqjL71yTpF8yidQ3mcAPRQ3jY3MNXYqTAEJgrxjt35tId7EVIavoOczj3CYxCSlvxQ8+HvZPQsg3Wd+6u/9Ecjxz6uM9BkTVY4O8bd+6D/EA+dK44Ew05Zfta6pzyxp/YnD+6tQN63CtsIskVFgXxmEIs+zvi8NUJ17SL9aI7SiwEiQzCJQJaegg8X/CoCwz/8BcQwOz6tipXPR2YZW7xaLweXZcKUj4wmpqVvVmBdYYU9jXY2MmFCU2guhMasC/y6VCqCFWbjeIAUV+V+5c5lllzDnGV7H6sfvMG/rSlbG4lSDio3XaKKxnv71OId50AxnN7k=&rank=1&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&destinationUrl=[destinationUrl]&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "amenities" : [
+        {
+          "id" : "2192",
+          "description" : "Free Wireless Internet"
+        }
+      ],
+      "vip" : false,
+      "clickTrackingUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdClick?trackingData=Cmp-IU16gQxFt6YnHRl6eQE78v/tlEM0L0Q7s3lvJiyReaL+ZzwidMEBBng8rV3sNLVdec1vByb6DBAc9WeG9GsI3ZBP4xuDgoAdVUfptFdnR5pQL/mBKa7YZjXdgyiQemAjba6QllCP+uewcopvIQNc9eGT70u+Q2keLRoplAn2IaqP0NSIXyRgAHHf+OI7fPVXIAhjjwmQAAJ8XiEpOSLlPTWebZo68vydQidEry0UEFStY1M3ghsNwV7/iT46M3Tbr+nZJo8QQGzjKTv0P41VSYgEXumOcLOjMBp1tAMcBezxB5xMzqIY51Ws2xXaJPkoK7+bGT/ZgitoHKUgotdn4FhwMLOR/KQ7gcS7x8VhY3duz2dnXzRlzwBNnxJLdYyF8itSTKvUB1dh09iDEG93uhf8wQowMgeKGwG/FnELNM/TCML4oUgP7oSR/Jk0RF4G4bf6obOBxf1YzLmk+52yNIQl/AehpeIjclqEuC4o+v3z0VbGUtEMnpoauu57BYIBDZHuLWXKEwiw8Y7qXc//TFNJIbOhWK5pXOdRz67X5jRVAg0Fu6TG8Beiv3OjTsKglVT7jVyTEUyTqk0oS+jzH65qW+MXZhLGqcSoF0orS7UMoYp/g2D+FPflJiHbpIj/wEQZZ11ncfn+dlnCZbzla8Om2mzXRxJUA2JOoknn/DgsnEUcvJl4sbedRJ+UCI6P8xEn4fQGWf1B6dfyOTT/gjF5i5bj47aLgtf25E9bQMm6aUKE5S9R4wCh5FxlzNfjUja6prgbOp32e6hO1AOhn43sbpcP2EAS3GOHDTqjL71yTpF8yidQ3mcAPRQ3jY3MNXYqTAEJgrxjt35tId7EVIavoOczj3CYxCSlvxQ8+HvZPQsg3Wd+6u/9Ecjxz6uM9BkTVY4O8bd+6D/EA+dK44Ew05Zfta6pzyxp/YnD+6tQN63CtsIskVFgXxmEIs+zvi8NUJ17SL9aI7SiwEiQzCJQJaegg8X/CoCwz/8BcQwOz6tipXPR2YZW7xaLweXZcKUj4wmpqVvVmBdYYU9jXY2MmFCU2guhMasC/y6VCqCFWbjeIAUV+V+5c5lllzDnGV7H6sfvMG/rSlbG4lSDio3XaKKxnv71OId50AxnN7k=&rank=1&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "longitude" : "-122.420091",
+      "hotelAddress" : {
+        "firstAddressLine" : "1015 Geary St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94109"
+      },
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "shortDiscountMessage" : "Save 15%",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "hotelStarRating" : "2.0",
+      "supplierType" : "MERCHANT",
+      "rateCurrencySymbol" : "$",
+      "hotelStarRatingCssClassName" : "2-0",
+      "percentRecommended" : "54",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "isShowEtpChoice" : false,
+      "hotelId" : "444672",
+      "structureName" : "HOTEL",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "149.00",
+        "priceToShowUsers" : "127",
+        "discountPercent" : -15,
+        "strikethroughPriceToShowUsersWithOutBurn" : "149",
+        "surchargeTotal" : "20.58",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "126.65",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "126.65",
+        "surchargeTotalForEntireStay" : "20.58",
+        "totalPriceWithMandatoryFees" : "147.23",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "6173",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "147.23",
+        "ratePlanCode" : "6173",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "149",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 294,
+              "bonus" : 294,
+              "total" : 588
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 294,
+              "bonus" : 294,
+              "total" : 588
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 294,
+              "bonus" : 294,
+              "total" : 588
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "149.00",
+            "rate" : "126.65"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "20.58",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "127",
+        "surchargesWithoutPropertyFeeForEntireStay" : "20.58",
+        "surchargesWithoutPropertyFee" : "20.58",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 147.23",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "170",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "126.65",
+        "surcharges" : [
+          {
+            "amount" : "20.58",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "airportCode" : "SFO",
+      "highestPriceFromSurvey" : "246",
+      "structureType" : 1,
+      "locationDescription" : "Downtown San Francisco",
+      "lowRate" : "126.65",
+      "hotelName" : "Monarch Hotel",
+      "isMobileExclusive" : false,
+      "omnitureAdDisplayedUrl" : "2955?AQB=1&v28=TravelAdImp|444672|0|Test&c16=TravelAdImp|444672|0|Test&events=event44&pe=lnk_o&pev2=APE:Sponsored%20listing%20impression&AQE=1",
+      "thumbnailUrl" : "/hotels/1000000/450000/444700/444672/5152a6d5_n.jpg",
+      "locationId" : "6151902",
+      "eligibleSlots" : [
+        "HSR_A",
+        "HSR_AA",
+        "HSR_B",
+        "HSR_C"
+      ],
+      "notAvailableMessage" : "",
+      "sortIndex" : "0",
+      "isMemberDeal" : false,
+      "available" : true,
+      "hasFreeCancellation" : false,
+      "isPaymentChoiceAvailable" : false,
+      "hotelDescription" : "This hotel is in San Francisco's theater district, 7 blocks from Union Square, and 12 blocks from Chinatown's main gate. Downtown San Francisco",
+      "isSameDayDRR" : false,
+      "nonLocalizedName" : "Monarch Hotel",
+      "recommendationTotal" : "1153",
+      "impressionTrackingUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdImpression?trackingData=Cmp-IU16gQxFt6YnHRl6eQE78v/tlEM0L0Q7s3lvJiyReaL+ZzwidMEBBng8rV3sNLVdec1vByb6DBAc9WeG9GsI3ZBP4xuDgoAdVUfptFdnR5pQL/mBKa7YZjXdgyiQemAjba6QllCP+uewcopvIQNc9eGT70u+Q2keLRoplAn2IaqP0NSIXyRgAHHf+OI7fPVXIAhjjwmQAAJ8XiEpOSLlPTWebZo68vydQidEry0UEFStY1M3ghsNwV7/iT46M3Tbr+nZJo8QQGzjKTv0P41VSYgEXumOcLOjMBp1tAMcBezxB5xMzqIY51Ws2xXaJPkoK7+bGT/ZgitoHKUgotdn4FhwMLOR/KQ7gcS7x8VhY3duz2dnXzRlzwBNnxJLdYyF8itSTKvUB1dh09iDEG93uhf8wQowMgeKGwG/FnELNM/TCML4oUgP7oSR/Jk0RF4G4bf6obOBxf1YzLmk+52yNIQl/AehpeIjclqEuC4o+v3z0VbGUtEMnpoauu57BYIBDZHuLWXKEwiw8Y7qXc//TFNJIbOhWK5pXOdRz67X5jRVAg0Fu6TG8Beiv3OjTsKglVT7jVyTEUyTqk0oS+jzH65qW+MXZhLGqcSoF0orS7UMoYp/g2D+FPflJiHbpIj/wEQZZ11ncfn+dlnCZbzla8Om2mzXRxJUA2JOoknn/DgsnEUcvJl4sbedRJ+UCI6P8xEn4fQGWf1B6dfyOTT/gjF5i5bj47aLgtf25E9bQMm6aUKE5S9R4wCh5FxlzNfjUja6prgbOp32e6hO1AOhn43sbpcP2EAS3GOHDTqjL71yTpF8yidQ3mcAPRQ3jY3MNXYqTAEJgrxjt35tId7EVIavoOczj3CYxCSlvxQ8+HvZPQsg3Wd+6u/9Ecjxz6uM9BkTVY4O8bd+6D/EA+dK44Ew05Zfta6pzyxp/YnD+6tQN63CtsIskVFgXxmEIs+zvi8NUJ17SL9aI7SiwEiQzCJQJaegg8X/CoCwz/8BcQwOz6tipXPR2YZW7xaLweXZcKUj4wmpqVvVmBdYYU9jXY2MmFCU2guhMasC/y6VCqCFWbjeIAUV+V+5c5lllzDnGV7H6sfvMG/rSlbG4lSDio3XaKKxnv71OId50AxnN7k=&rank=1&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "omnitureAdClickedUrl" : "2955?AQB=1&v28=TravelAdClick|444672|0|Test&c16=TravelAdClick|444672|0|Test&pe=lnk_o&pev1=D=url&pev2=Sponsored%20Listing%20Click&AQE=1"
+    },
+    {
+      "nonLocalizedName" : "Hotel Nikko San Francisco",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "179.00",
+        "priceToShowUsers" : "161",
+        "discountPercent" : -10,
+        "strikethroughPriceToShowUsersWithOutBurn" : "179",
+        "surchargeTotal" : "26.53",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "161.10",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "161.10",
+        "surchargeTotalForEntireStay" : "26.53",
+        "totalPriceWithMandatoryFees" : "187.63",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "14738",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "187.63",
+        "ratePlanCode" : "208470397",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "179",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 375,
+              "bonus" : 375,
+              "total" : 750
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 375,
+              "bonus" : 375,
+              "total" : 750
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 375,
+              "bonus" : 375,
+              "total" : 750
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "179.00",
+            "rate" : "161.10"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "26.53",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "161",
+        "surchargesWithoutPropertyFeeForEntireStay" : "26.53",
+        "surchargesWithoutPropertyFee" : "26.53",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 187.63",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "206",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "161.10",
+        "surcharges" : [
+          {
+            "amount" : "26.53",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Private sale: save 10%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "94",
+        "brandName" : "Nikko"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "87",
+      "largeThumbnailUrl" : "/hotels/1000000/30000/23500/23406/ae42cacd_d.jpg",
+      "isMemberDeal" : true,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "6872",
+      "roomsLeftAtThisRate" : "30",
+      "highestPriceFromSurvey" : "613",
+      "hotelAddress" : {
+        "firstAddressLine" : "222 Mason St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94102"
+      },
+      "proximityDistanceInKiloMeters" : "0.226",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "The Asian-inspired Hotel Nikko San Francisco is located downtown, a 4-minute walk from Union Square and the designer shops of Westfield San Francisco Centre. Guests can catch a cable car 2 blocks south, and both Curran Theatre and American Conservatory Theater are right around the corner. Union Square",
+      "hotelStarRating" : "4.0",
+      "hasFreeCancellation" : false,
+      "locationDescription" : "Union Square",
+      "hotelId" : "23406",
+      "rateCurrencyCode" : "USD",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "shortDiscountMessage" : "Save 10%",
+      "hotelName" : "Hotel Nikko San Francisco",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.409575",
+      "hotelGuestRating" : "4.4",
+      "available" : true,
+      "lowRate" : "161.10",
+      "thumbnailUrl" : "/hotels/1000000/30000/23500/23406/ae42cacd_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "7937",
+      "localizedHotelName" : "Hotel Nikko San Francisco",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "1",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : true,
+      "proximityDistanceInMiles" : "0.14045991298943444",
+      "isMobileExclusive" : false,
+      "latitude" : "37.785683"
+    },
+    {
+      "nonLocalizedName" : "Hotel Triton",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "159.00",
+        "priceToShowUsers" : "135",
+        "discountPercent" : -15,
+        "dailyMandatoryFee" : "29.11",
+        "strikethroughPriceToShowUsersWithOutBurn" : "159",
+        "surchargeTotal" : "22.23",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "135.15",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "135.15",
+        "surchargeTotalForEntireStay" : "22.23",
+        "totalPriceWithMandatoryFees" : "186.49",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "201312520",
+        "showResortFeeMessage" : true,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "157.38",
+        "ratePlanCode" : "206759146",
+        "checkoutPriceType" : "totalPriceWithMandatoryFees",
+        "strikethroughPriceToShowUsers" : "159",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 315,
+              "bonus" : 315,
+              "total" : 630
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 315,
+              "bonus" : 315,
+              "total" : 630
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 315,
+              "bonus" : 315,
+              "total" : 630
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "159.00",
+            "rate" : "135.15"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "22.23",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "135",
+        "surchargesWithoutPropertyFeeForEntireStay" : "22.23",
+        "surchargesWithoutPropertyFee" : "22.23",
+        "mandatoryFees" : [
+          {
+            "feeName" : "Resort fee",
+            "amount" : "29.11"
+          }
+        ],
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "29.11",
+        "formattedTotalPriceWithMandatoryFees" : "$ 186.49",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "181",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "135.15",
+        "surcharges" : [
+          {
+            "amount" : "22.23",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Save 15%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "85",
+      "largeThumbnailUrl" : "/hotels/1000000/10000/1200/1110/0fdb0ab1_d.jpg",
+      "isMemberDeal" : false,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "1469",
+      "roomsLeftAtThisRate" : "5",
+      "highestPriceFromSurvey" : "399",
+      "hotelAddress" : {
+        "firstAddressLine" : "342 Grant Ave",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94108"
+      },
+      "proximityDistanceInKiloMeters" : "0.4040000000000001",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Blithely original, the boutique-style Hotel Triton is located across from Chinatown's Dragon Gate, 2 blocks from San Francisco's Union Square and financial district, and 6 blocks from Nob Hill. Union Square",
+      "hotelStarRating" : "4.0",
+      "hasFreeCancellation" : false,
+      "locationDescription" : "Union Square",
+      "hotelId" : "1110",
+      "rateCurrencyCode" : "USD",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "shortDiscountMessage" : "Save 15%",
+      "hotelName" : "Hotel Triton",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.405492",
+      "hotelGuestRating" : "4.1",
+      "available" : true,
+      "lowRate" : "135.15",
+      "thumbnailUrl" : "/hotels/1000000/10000/1200/1110/0fdb0ab1_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "1728",
+      "localizedHotelName" : "Hotel Triton",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "2",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.2510876320696085",
+      "isMobileExclusive" : false,
+      "latitude" : "37.790339"
+    },
+    {
+      "nonLocalizedName" : "Hotel Spero",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "264.99",
+        "priceToShowUsers" : "143",
+        "discountPercent" : -46,
+        "dailyMandatoryFee" : "34.19",
+        "strikethroughPriceToShowUsersWithOutBurn" : "265",
+        "surchargeTotal" : "23.35",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "143.09",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "143.09",
+        "surchargeTotalForEntireStay" : "23.35",
+        "totalPriceWithMandatoryFees" : "200.63",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "202258435",
+        "showResortFeeMessage" : true,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "166.44",
+        "ratePlanCode" : "211673874",
+        "checkoutPriceType" : "totalPriceWithMandatoryFees",
+        "strikethroughPriceToShowUsers" : "265",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 333,
+              "bonus" : 333,
+              "total" : 666
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 333,
+              "bonus" : 333,
+              "total" : 666
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 333,
+              "bonus" : 333,
+              "total" : 666
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "264.99",
+            "rate" : "143.09"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "23.35",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "143",
+        "surchargesWithoutPropertyFeeForEntireStay" : "23.35",
+        "surchargesWithoutPropertyFee" : "23.35",
+        "mandatoryFees" : [
+          {
+            "feeName" : "Resort fee",
+            "amount" : "34.19"
+          }
+        ],
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "34.19",
+        "formattedTotalPriceWithMandatoryFees" : "$ 200.63",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "288",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "143.09",
+        "surcharges" : [
+          {
+            "amount" : "23.35",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Private sale: save 46%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "57",
+      "largeThumbnailUrl" : "/hotels/1000000/20000/12500/12493/07b56f09_d.jpg",
+      "isMemberDeal" : true,
+      "airportCode" : "",
+      "recommendationTotal" : "498",
+      "roomsLeftAtThisRate" : "2",
+      "highestPriceFromSurvey" : "299",
+      "hotelAddress" : {
+        "firstAddressLine" : "405 Taylor St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94102"
+      },
+      "proximityDistanceInKiloMeters" : "0.326",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Located in Downtown San Francisco, this romantic hotel is within a 15-minute walk of Powell and Market Cable Car Turnaround, Asian Art Museum of San Francisco, and San Francisco Museum of Modern Art. Cable Car Museum and San Francisco City Hall are also within 1 mi (2 km). Powell St. Station is 7 minutes by foot and Civic Center Station is 11 minutes.  Union Square",
+      "hotelStarRating" : "4.0",
+      "hasFreeCancellation" : false,
+      "locationDescription" : "Union Square",
+      "hotelId" : "12493",
+      "rateCurrencyCode" : "USD",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "shortDiscountMessage" : "Save 46%",
+      "hotelName" : "Hotel Spero",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.411598",
+      "hotelGuestRating" : "4.4",
+      "available" : true,
+      "lowRate" : "143.09",
+      "thumbnailUrl" : "/hotels/1000000/20000/12500/12493/07b56f09_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "872",
+      "localizedHotelName" : "Hotel Spero",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "3",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : true,
+      "proximityDistanceInMiles" : "0.2026103169670603",
+      "isMobileExclusive" : false,
+      "latitude" : "37.786224"
+    },
+    {
+      "nonLocalizedName" : "The Clift Royal Sonesta Hotel",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "189.00",
+        "priceToShowUsers" : "170",
+        "discountPercent" : -10,
+        "dailyMandatoryFee" : "28.00",
+        "strikethroughPriceToShowUsersWithOutBurn" : "189",
+        "surchargeTotal" : "27.97",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "170.10",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "170.10",
+        "surchargeTotalForEntireStay" : "27.97",
+        "totalPriceWithMandatoryFees" : "226.07",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "212401746",
+        "showResortFeeMessage" : true,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "198.07",
+        "ratePlanCode" : "236036234",
+        "checkoutPriceType" : "totalPriceWithMandatoryFees",
+        "strikethroughPriceToShowUsers" : "189",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 396,
+              "bonus" : 396,
+              "total" : 792
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 396,
+              "bonus" : 396,
+              "total" : 792
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 396,
+              "bonus" : 396,
+              "total" : 792
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "189.00",
+            "rate" : "170.10"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "27.97",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "170",
+        "surchargesWithoutPropertyFeeForEntireStay" : "27.97",
+        "surchargesWithoutPropertyFee" : "27.97",
+        "mandatoryFees" : [
+          {
+            "feeName" : "Resort fee",
+            "amount" : "28.00"
+          }
+        ],
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "28.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 226.07",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "217",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "170.10",
+        "surcharges" : [
+          {
+            "amount" : "27.97",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Private sale: save 10%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "244",
+        "brandName" : "Sonesta Hotel"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "78",
+      "largeThumbnailUrl" : "/hotels/1000000/30000/21100/21073/75451fa5_d.jpg",
+      "isMemberDeal" : true,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "3234",
+      "roomsLeftAtThisRate" : "114",
+      "highestPriceFromSurvey" : "399",
+      "hotelAddress" : {
+        "firstAddressLine" : "495 Geary St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94102"
+      },
+      "proximityDistanceInKiloMeters" : "0.27",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Located in Downtown San Francisco, this historic hotel is within a 10-minute walk of SHN Curran Theatre, Golden Gate Theatre, and Powell and Market Cable Car Turnaround. Warfield Theater and Westfield San Francisco Centre are also within 10 minutes. Powell St. Station is 7 minutes by foot and Montgomery St. Station is 11 minutes.  Union Square",
+      "hotelStarRating" : "4.0",
+      "hasFreeCancellation" : false,
+      "amenities" : [
+        {
+          "id" : "2191",
+          "description" : "Free High-Speed Internet"
+        }
+      ],
+      "hotelId" : "21073",
+      "locationDescription" : "Union Square",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "rateCurrencyCode" : "USD",
+      "hotelName" : "The Clift Royal Sonesta Hotel",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.41114",
+      "hotelGuestRating" : "4.1",
+      "shortDiscountMessage" : "Save 10%",
+      "available" : true,
+      "lowRate" : "170.10",
+      "thumbnailUrl" : "/hotels/1000000/30000/21100/21073/75451fa5_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "4121",
+      "localizedHotelName" : "The Clift Royal Sonesta Hotel",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "4",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : true,
+      "proximityDistanceInMiles" : "0.16780609073958982",
+      "isMobileExclusive" : false,
+      "latitude" : "37.786709"
+    },
+    {
+      "nonLocalizedName" : "Staypineapple, An Elegant Hotel, Union Square",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "129.00",
+        "priceToShowUsers" : "129",
+        "discountPercent" : -67,
+        "dailyMandatoryFee" : "29.08",
+        "strikethroughPriceToShowUsersWithOutBurn" : "129",
+        "surchargeTotal" : "21.21",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "129.00",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "129.00",
+        "surchargeTotalForEntireStay" : "21.21",
+        "totalPriceWithMandatoryFees" : "179.29",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "201188175",
+        "showResortFeeMessage" : true,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "150.21",
+        "ratePlanCode" : "205616712",
+        "checkoutPriceType" : "totalPriceWithMandatoryFees",
+        "strikethroughPriceToShowUsers" : "389",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 300,
+              "bonus" : 300,
+              "total" : 600
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 300,
+              "bonus" : 300,
+              "total" : 600
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 300,
+              "bonus" : 300,
+              "total" : 600
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "false",
+            "baseRate" : "129.00",
+            "rate" : "129.00"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "21.21",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "129",
+        "surchargesWithoutPropertyFeeForEntireStay" : "21.21",
+        "surchargesWithoutPropertyFee" : "21.21",
+        "mandatoryFees" : [
+          {
+            "feeName" : "Resort fee",
+            "amount" : "29.08"
+          }
+        ],
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "29.08",
+        "formattedTotalPriceWithMandatoryFees" : "$ 179.29",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "150",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "129.00",
+        "surcharges" : [
+          {
+            "amount" : "21.21",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "3613",
+        "brandName" : "Staypineapple Hotels"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "86",
+      "largeThumbnailUrl" : "/hotels/1000000/20000/10300/10266/ab1920bc_d.jpg",
+      "isMemberDeal" : false,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "679",
+      "roomsLeftAtThisRate" : "14",
+      "highestPriceFromSurvey" : "389",
+      "hotelAddress" : {
+        "firstAddressLine" : "580 Geary St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94102"
+      },
+      "proximityDistanceInKiloMeters" : "0.413",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Built in 1913, this handsomely updated boutique hotel is in the midst of San Francisco's Union Square district, 2 blocks from the Curran and ACT theaters, and 3 from the Golden Gate Theatre. Union Square",
+      "hotelStarRating" : "4.0",
+      "hasFreeCancellation" : false,
+      "locationDescription" : "Union Square",
+      "hotelId" : "10266",
+      "rateCurrencyCode" : "USD",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "shortDiscountMessage" : "",
+      "hotelName" : "Staypineapple, An Elegant Hotel, Union Square",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.41285",
+      "hotelGuestRating" : "4.5",
+      "available" : true,
+      "lowRate" : "129.00",
+      "thumbnailUrl" : "/hotels/1000000/20000/10300/10266/ab1920bc_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "793",
+      "localizedHotelName" : "Staypineapple, An Elegant Hotel, Union Square",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "5",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.25668116842759475",
+      "isMobileExclusive" : false,
+      "latitude" : "37.78685"
+    },
+    {
+      "nonLocalizedName" : "Mystic Hotel",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "140.00",
+        "priceToShowUsers" : "126",
+        "discountPercent" : -10,
+        "strikethroughPriceToShowUsersWithOutBurn" : "140",
+        "surchargeTotal" : "24.50",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "126.00",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "126.00",
+        "surchargeTotalForEntireStay" : "24.50",
+        "totalPriceWithMandatoryFees" : "150.50",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "210006631",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "150.50",
+        "ratePlanCode" : "220033214",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "140",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 301,
+              "bonus" : 301,
+              "total" : 602
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 301,
+              "bonus" : 301,
+              "total" : 602
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 301,
+              "bonus" : 301,
+              "total" : 602
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "140.00",
+            "rate" : "126.00"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "24.50",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "126",
+        "surchargesWithoutPropertyFeeForEntireStay" : "24.50",
+        "surchargesWithoutPropertyFee" : "24.50",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 150.50",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "165",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "126.00",
+        "surcharges" : [
+          {
+            "amount" : "24.50",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Private sale: save 10%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "3-5",
+      "percentRecommended" : "79",
+      "largeThumbnailUrl" : "/hotels/1000000/50000/49800/49777/23f5aee4_d.jpg",
+      "isMemberDeal" : true,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "2202",
+      "roomsLeftAtThisRate" : "3",
+      "proximityDistanceInKiloMeters" : "0.296",
+      "hotelAddress" : {
+        "firstAddressLine" : "417 Stockton St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94108"
+      },
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Located in Downtown San Francisco, this boutique hotel is within a 10-minute walk of SHN Curran Theatre, Powell and Market Cable Car Turnaround, and Westfield San Francisco Centre. San Francisco Museum of Modern Art and Moscone Convention Center are also within 15 minutes. Powell St. Station is 7 minutes by foot and Montgomery St. Station is 8 minutes.  Union Square",
+      "hotelStarRating" : "3.5",
+      "hasFreeCancellation" : false,
+      "locationDescription" : "Union Square",
+      "hotelId" : "49777",
+      "rateCurrencyCode" : "USD",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "shortDiscountMessage" : "Save 10%",
+      "hotelName" : "Mystic Hotel",
+      "didGetBackHighestPriceFromSurvey" : false,
+      "longitude" : "-122.407053",
+      "hotelGuestRating" : "3.9",
+      "available" : true,
+      "lowRate" : "126.00",
+      "thumbnailUrl" : "/hotels/1000000/50000/49800/49777/23f5aee4_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "2797",
+      "localizedHotelName" : "Mystic Hotel",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "6",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.18396519577377252",
+      "isMobileExclusive" : false,
+      "latitude" : "37.789901"
+    },
+    {
+      "nonLocalizedName" : "Executive Hotel Vintage Court",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "152.10",
+        "priceToShowUsers" : "122",
+        "discountPercent" : -20,
+        "strikethroughPriceToShowUsersWithOutBurn" : "152",
+        "surchargeTotal" : "30.23",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "121.68",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "121.68",
+        "surchargeTotalForEntireStay" : "30.23",
+        "totalPriceWithMandatoryFees" : "151.91",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "579",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "151.91",
+        "ratePlanCode" : "200087300",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "152",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 304,
+              "bonus" : 304,
+              "total" : 608
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 304,
+              "bonus" : 304,
+              "total" : 608
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 304,
+              "bonus" : 304,
+              "total" : 608
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "152.10",
+            "rate" : "121.68"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "30.23",
+            "type" : "TAX_ALL"
+          },
+          {
+            "amount" : "9.00",
+            "type" : "FEE_SERVICE"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "122",
+        "surchargesWithoutPropertyFeeForEntireStay" : "21.23",
+        "surchargesWithoutPropertyFee" : "21.23",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 151.91",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "182",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "121.68",
+        "surcharges" : [
+          {
+            "amount" : "30.23",
+            "type" : "TAX_ALL"
+          },
+          {
+            "amount" : "9.00",
+            "type" : "FEE_SERVICE"
+          }
+        ]
+      },
+      "discountMessage" : "Save 20%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "2001",
+        "brandName" : "Executive Hotels & Resorts"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "3-0",
+      "percentRecommended" : "82",
+      "largeThumbnailUrl" : "/hotels/1000000/10000/5400/5338/4bfa1037_d.jpg",
+      "isMemberDeal" : false,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "1957",
+      "roomsLeftAtThisRate" : "2",
+      "highestPriceFromSurvey" : "437",
+      "hotelAddress" : {
+        "firstAddressLine" : "650 Bush Street",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94108"
+      },
+      "proximityDistanceInKiloMeters" : "0.331",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Located in Downtown San Francisco, this romantic hotel is within a 15-minute walk of Westfield San Francisco Centre and San Francisco Museum of Modern Art. Moscone Convention Center and Ferry Building Marketplace are also within 1 mi (2 km). Powell St. Station is 9 minutes by foot and Montgomery St. Station is 9 minutes.  Downtown San Francisco",
+      "hotelStarRating" : "3.0",
+      "hasFreeCancellation" : false,
+      "amenities" : [
+        {
+          "id" : "2193",
+          "description" : "Continental Breakfast for 2"
+        }
+      ],
+      "hotelId" : "5338",
+      "locationDescription" : "Downtown San Francisco",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "rateCurrencyCode" : "USD",
+      "hotelName" : "Executive Hotel Vintage Court",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.408051",
+      "hotelGuestRating" : "3.8",
+      "shortDiscountMessage" : "Save 20%",
+      "available" : true,
+      "lowRate" : "121.68",
+      "thumbnailUrl" : "/hotels/1000000/10000/5400/5338/4bfa1037_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "2397",
+      "localizedHotelName" : "Executive Hotel Vintage Court",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "7",
+      "stateProvinceCode" : "CA",
+      "locationId" : "6151902",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.20571783716594158",
+      "isMobileExclusive" : false,
+      "latitude" : "37.790375"
+    },
+    {
+      "nonLocalizedName" : "Hotel Union Square",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "204.00",
+        "priceToShowUsers" : "153",
+        "discountPercent" : -25,
+        "dailyMandatoryFee" : "33.06",
+        "strikethroughPriceToShowUsersWithOutBurn" : "204",
+        "surchargeTotal" : "54.28",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "153.00",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "153.00",
+        "surchargeTotalForEntireStay" : "54.28",
+        "totalPriceWithMandatoryFees" : "240.34",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "201474876",
+        "showResortFeeMessage" : true,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "207.28",
+        "ratePlanCode" : "222030223",
+        "checkoutPriceType" : "totalPriceWithMandatoryFees",
+        "strikethroughPriceToShowUsers" : "204",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 415,
+              "bonus" : 415,
+              "total" : 830
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 415,
+              "bonus" : 415,
+              "total" : 830
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 415,
+              "bonus" : 415,
+              "total" : 830
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "204.00",
+            "rate" : "153.00"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "54.28",
+            "type" : "TAX_ALL"
+          },
+          {
+            "amount" : "25.00",
+            "type" : "FEE_SERVICE"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "153",
+        "surchargesWithoutPropertyFeeForEntireStay" : "29.28",
+        "surchargesWithoutPropertyFee" : "29.28",
+        "mandatoryFees" : [
+          {
+            "feeName" : "Resort fee",
+            "amount" : "33.06"
+          }
+        ],
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "33.06",
+        "formattedTotalPriceWithMandatoryFees" : "$ 240.34",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "258",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "153.00",
+        "surcharges" : [
+          {
+            "amount" : "54.28",
+            "type" : "TAX_ALL"
+          },
+          {
+            "amount" : "25.00",
+            "type" : "FEE_SERVICE"
+          }
+        ]
+      },
+      "discountMessage" : "Book now and save!",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "3201",
+        "brandName" : "Highgate Independent"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "3-5",
+      "percentRecommended" : "75",
+      "largeThumbnailUrl" : "/hotels/1000000/30000/23400/23395/3e548c73_d.jpg",
+      "isMemberDeal" : false,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "1603",
+      "roomsLeftAtThisRate" : "5",
+      "highestPriceFromSurvey" : "253",
+      "hotelAddress" : {
+        "firstAddressLine" : "114 Powell St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94102"
+      },
+      "proximityDistanceInKiloMeters" : "0.176",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Situated on the cable car line in the downtown shopping district, the boutique hotel is 2 blocks from Union Square and 4 blocks from the Moscone Center and San Francisco Museum of Modern Art (SFMOMA). Union Square",
+      "hotelStarRating" : "3.5",
+      "hasFreeCancellation" : false,
+      "amenities" : [
+        {
+          "id" : "1073742786",
+          "description" : "Free Breakfast"
+        }
+      ],
+      "hotelId" : "23395",
+      "locationDescription" : "Union Square",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "rateCurrencyCode" : "USD",
+      "hotelName" : "Hotel Union Square",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.407888",
+      "hotelGuestRating" : "3.7",
+      "shortDiscountMessage" : "Promo",
+      "available" : true,
+      "lowRate" : "153.00",
+      "thumbnailUrl" : "/hotels/1000000/30000/23400/23395/3e548c73_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "2151",
+      "localizedHotelName" : "Hotel Union Square",
+      "isDiscountRestrictedToCurrentSourceType" : true,
+      "sortIndex" : "8",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.1093847110006215",
+      "isMobileExclusive" : true,
+      "latitude" : "37.785837"
+    },
+    {
+      "nonLocalizedName" : "Virgin Hotels San Francisco",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "235.00",
+        "priceToShowUsers" : "188",
+        "discountPercent" : -20,
+        "strikethroughPriceToShowUsersWithOutBurn" : "235",
+        "surchargeTotal" : "30.92",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "188.00",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "188.00",
+        "surchargeTotalForEntireStay" : "30.92",
+        "totalPriceWithMandatoryFees" : "218.92",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "221431835",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "218.92",
+        "ratePlanCode" : "296131944",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "235",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 438,
+              "bonus" : 438,
+              "total" : 876
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 438,
+              "bonus" : 438,
+              "total" : 876
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 438,
+              "bonus" : 438,
+              "total" : 876
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "235.00",
+            "rate" : "188.00"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "30.92",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "188",
+        "surchargesWithoutPropertyFeeForEntireStay" : "30.92",
+        "surchargesWithoutPropertyFee" : "30.92",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 218.92",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "266",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "188.00",
+        "surcharges" : [
+          {
+            "amount" : "30.92",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Save 20%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "0",
+      "largeThumbnailUrl" : "/hotels/28000000/27120000/27110600/27110513/c306a778_d.jpg",
+      "isMemberDeal" : false,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "0",
+      "roomsLeftAtThisRate" : "4",
+      "highestPriceFromSurvey" : "525",
+      "hotelAddress" : {
+        "firstAddressLine" : "250 4th Street",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94103"
+      },
+      "proximityDistanceInKiloMeters" : "0.773",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "Located in Downtown San Francisco, this hotel is within a 15-minute walk of San Francisco Museum of Modern Art and Warfield Theater. Oracle Park and Orpheum Theater are also within 1 mi (2 km). Powell St. Station is 8 minutes by foot and Montgomery St. Station is 12 minutes.  South of Market",
+      "hotelStarRating" : "4.0",
+      "hasFreeCancellation" : false,
+      "locationDescription" : "South of Market",
+      "hotelId" : "27110513",
+      "rateCurrencyCode" : "USD",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "shortDiscountMessage" : "Save 20%",
+      "hotelName" : "Virgin Hotels San Francisco",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.4021",
+      "hotelGuestRating" : "4.5",
+      "available" : true,
+      "lowRate" : "188.00",
+      "thumbnailUrl" : "/hotels/28000000/27120000/27110600/27110513/c306a778_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "28",
+      "localizedHotelName" : "Virgin Hotels San Francisco",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "9",
+      "stateProvinceCode" : "CA",
+      "locationId" : "160166",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.4804226227470479",
+      "isMobileExclusive" : false,
+      "latitude" : "37.78239"
+    },
+    {
+      "nonLocalizedName" : "Handlery Union Square Hotel",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "212.92",
+        "priceToShowUsers" : "142",
+        "discountPercent" : -34,
+        "strikethroughPriceToShowUsersWithOutBurn" : "213",
+        "surchargeTotal" : "23.30",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "141.59",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "141.59",
+        "surchargeTotalForEntireStay" : "23.30",
+        "totalPriceWithMandatoryFees" : "164.89",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "284216",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "164.89",
+        "ratePlanCode" : "831901",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "213",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 330,
+              "bonus" : 330,
+              "total" : 660
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 330,
+              "bonus" : 330,
+              "total" : 660
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 330,
+              "bonus" : 330,
+              "total" : 660
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "212.92",
+            "rate" : "141.59"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "23.30",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "142",
+        "surchargesWithoutPropertyFeeForEntireStay" : "23.30",
+        "surchargesWithoutPropertyFee" : "23.30",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 164.89",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "236",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "141.59",
+        "surcharges" : [
+          {
+            "amount" : "23.30",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "discountMessage" : "Private sale: save 34%",
+      "isSameDayDRR" : false,
+      "structureName" : "HOTEL",
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "structureType" : 1,
+      "hotelStarRatingCssClassName" : "3-5",
+      "percentRecommended" : "82",
+      "largeThumbnailUrl" : "/hotels/1000000/10000/6700/6666/b9b43d8b_d.jpg",
+      "isMemberDeal" : true,
+      "airportCode" : "SFO",
+      "recommendationTotal" : "4042",
+      "roomsLeftAtThisRate" : "20",
+      "highestPriceFromSurvey" : "369",
+      "hotelAddress" : {
+        "firstAddressLine" : "351 Geary St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94102"
+      },
+      "proximityDistanceInKiloMeters" : "0.072",
+      "isShowEtpChoice" : false,
+      "distanceUnit" : "Miles",
+      "hotelDescription" : "A half-block from cable cars, this hotel is 2 blocks from Westfield San Francisco Shopping Centre; the Moscone Center and the San Francisco Museum of Modern Art are 8 blocks away. Union Square",
+      "hotelStarRating" : "3.5",
+      "hasFreeCancellation" : false,
+      "amenities" : [
+        {
+          "id" : "2192",
+          "description" : "Free Wireless Internet"
+        }
+      ],
+      "hotelId" : "6666",
+      "locationDescription" : "Union Square",
+      "isDudley" : false,
+      "notAvailableMessage" : "",
+      "rateCurrencyCode" : "USD",
+      "hotelName" : "Handlery Union Square Hotel",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "longitude" : "-122.40902",
+      "hotelGuestRating" : "4.0",
+      "shortDiscountMessage" : "Save 34%",
+      "available" : true,
+      "lowRate" : "141.59",
+      "thumbnailUrl" : "/hotels/1000000/10000/6700/6666/b9b43d8b_n.jpg",
+      "rateCurrencySymbol" : "$",
+      "reviewTotal" : "4909",
+      "localizedHotelName" : "Handlery Union Square Hotel",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "sortIndex" : "10",
+      "stateProvinceCode" : "CA",
+      "locationId" : "800129",
+      "isSponsoredListing" : false,
+      "isPaymentChoiceAvailable" : false,
+      "supplierType" : "MERCHANT",
+      "vip" : false,
+      "proximityDistanceInMiles" : "0.044748290863890615",
+      "isMobileExclusive" : false,
+      "latitude" : "37.78733"
+    },
+    {
+      "discountMessage" : "Member’s price: 65%",
+      "latitude" : "37.788547",
+      "isSponsoredListing" : true,
+      "fallbackImage" : "/hotels/13000000/12680000/12671300/12671293/0a945c93_t.jpg",
+      "largeThumbnailUrl" : "/hotels/13000000/12680000/12671300/12671293/0a945c93_d.jpg",
+      "proximityDistanceInKiloMeters" : "1.187",
+      "reviewTotal" : "642",
+      "proximityDistanceInMiles" : "0.737725295214419",
+      "hotelGuestRating" : "3.3",
+      "stateProvinceCode" : "CA",
+      "roomsLeftAtThisRate" : "14",
+      "distanceUnit" : "Miles",
+      "isDudley" : false,
+      "localizedHotelName" : "Calista Organic Hotel",
+      "rateCurrencyCode" : "USD",
+      "clickTrackingRedirectUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdClickRedirect?trackingData=Cmp-IU16gQxFt6bRGpt9lMXM+8Jn90rowvOtE8ahVw8NawgX+RkzsrYSFHjklvvIFfRr7458x9b+M28xG2dxdHGoOps1vGpTOnNk/9mr4Z+iQ0ekpONgtEguGEuq7i41pwcrsuwlGPu2UpKPVNPi2pFZ7WHSbyv4Z9EvNDJPbJaR9RLgxgdZ6JSkDmlO+SIxLlKyzpagOuFwCsCRY5KSn3DV2XM6uHqJOrS3ccc+tGDsHOJo+EvfHsRZ9yQbY9XREIxTRmvhaciTwpqJoeVaD7Rd/JM/jt29mdEc8g3jlRZDMGHxsomvHkCx0dFdC3vMfRWmogEtITrNEpWQNxtIBcDZvtfGLhFWGCIgjZkNBGDrtNbDLcQKPVgbb9eMnFYyPSycG3HFuh+NHhy8B81ekd5cQq/hIYMtT6N0XSKZF9oAe8+nNx1UyBug3eb3oEKddtTs+0Cq6j2twd+oVoGmpZeD0cqD3qkzopQh8pmolARxaaUsVYX+OxpmF/KxRhitvkXtt4KEVBwpl7kSW7ZkqUUZhaww1tQ6fY5p2NP2SMl0FsEL8XaDIPccelBDBadLLrwkghNh8duEimBFRlDzKPQU8HziXOOI3mv9VOi0wNUoxJj06f4h6fVqO+hjcugRv2UKIe2CEYpsXcDsJJYYdDdVYK1HkKdwp35XeSbec/wr5dqxpmfLy9SQvrvuoQ8Ycjwf1ryBIINnBvKWoLs/U1iUXRE5l1W0WOvmTqlX3SL/GbdPz+KgcIWJ0Kw1ZGKXhUCYjzOYN6APMRwnKZ7pr+xtesPwpQTjuqAMfnJJW4Xjpun8GmN2oOd3wAgpZdh3uZg7tkLOwUwKD1Ptwgx+1v3Six51wcie/cE1zkhP7wJ95lmb9+Stj+JjGGyIAXG6Zi3O7yHKoAklNjsaedJ+o3C089Fz/Ym5sSatGyeOQgFntxDhmMW7MXg8D/TkY6VPKrqI0Y6pCpKBEW3X9iMDS9fmZG18QTPHcfapowxieIa6SZd56/WJpAwdvKDA6m45Jq1R90NwC1svsvyNsLrYvV5dypqDsLFA0y8h+JVuPfTm+tKIJ4V8H1d2p93ZDkFF5Ats/PPWcDN4BGKWWf8wt59e0iZvQpCZrnd+rXwdv4u96BXffzw6X0BQaw==&rank=2&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&destinationUrl=[destinationUrl]&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "amenities" : [
+        {
+          "id" : "1073742787",
+          "description" : "Free Internet"
+        }
+      ],
+      "vip" : false,
+      "clickTrackingUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdClick?trackingData=Cmp-IU16gQxFt6bRGpt9lMXM+8Jn90rowvOtE8ahVw8NawgX+RkzsrYSFHjklvvIFfRr7458x9b+M28xG2dxdHGoOps1vGpTOnNk/9mr4Z+iQ0ekpONgtEguGEuq7i41pwcrsuwlGPu2UpKPVNPi2pFZ7WHSbyv4Z9EvNDJPbJaR9RLgxgdZ6JSkDmlO+SIxLlKyzpagOuFwCsCRY5KSn3DV2XM6uHqJOrS3ccc+tGDsHOJo+EvfHsRZ9yQbY9XREIxTRmvhaciTwpqJoeVaD7Rd/JM/jt29mdEc8g3jlRZDMGHxsomvHkCx0dFdC3vMfRWmogEtITrNEpWQNxtIBcDZvtfGLhFWGCIgjZkNBGDrtNbDLcQKPVgbb9eMnFYyPSycG3HFuh+NHhy8B81ekd5cQq/hIYMtT6N0XSKZF9oAe8+nNx1UyBug3eb3oEKddtTs+0Cq6j2twd+oVoGmpZeD0cqD3qkzopQh8pmolARxaaUsVYX+OxpmF/KxRhitvkXtt4KEVBwpl7kSW7ZkqUUZhaww1tQ6fY5p2NP2SMl0FsEL8XaDIPccelBDBadLLrwkghNh8duEimBFRlDzKPQU8HziXOOI3mv9VOi0wNUoxJj06f4h6fVqO+hjcugRv2UKIe2CEYpsXcDsJJYYdDdVYK1HkKdwp35XeSbec/wr5dqxpmfLy9SQvrvuoQ8Ycjwf1ryBIINnBvKWoLs/U1iUXRE5l1W0WOvmTqlX3SL/GbdPz+KgcIWJ0Kw1ZGKXhUCYjzOYN6APMRwnKZ7pr+xtesPwpQTjuqAMfnJJW4Xjpun8GmN2oOd3wAgpZdh3uZg7tkLOwUwKD1Ptwgx+1v3Six51wcie/cE1zkhP7wJ95lmb9+Stj+JjGGyIAXG6Zi3O7yHKoAklNjsaedJ+o3C089Fz/Ym5sSatGyeOQgFntxDhmMW7MXg8D/TkY6VPKrqI0Y6pCpKBEW3X9iMDS9fmZG18QTPHcfapowxieIa6SZd56/WJpAwdvKDA6m45Jq1R90NwC1svsvyNsLrYvV5dypqDsLFA0y8h+JVuPfTm+tKIJ4V8H1d2p93ZDkFF5Ats/PPWcDN4BGKWWf8wt59e0iZvQpCZrnd+rXwdv4u96BXffzw6X0BQaw==&rank=2&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "longitude" : "-122.421629",
+      "hotelAddress" : {
+        "firstAddressLine" : "1485 Bush Street",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94109"
+      },
+      "jsonHotelBrand" : {
+        "brandId" : "0",
+        "brandName" : "Independent"
+      },
+      "shortDiscountMessage" : "Save 65%",
+      "didGetBackHighestPriceFromSurvey" : true,
+      "hotelStarRating" : "3.0",
+      "supplierType" : "MERCHANT",
+      "rateCurrencySymbol" : "$",
+      "hotelStarRatingCssClassName" : "3-0",
+      "percentRecommended" : "76",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "isShowEtpChoice" : false,
+      "hotelId" : "12671293",
+      "structureName" : "HOTEL",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "332.50",
+        "priceToShowUsers" : "113",
+        "discountPercent" : -66,
+        "strikethroughPriceToShowUsersWithOutBurn" : "333",
+        "surchargeTotal" : "18.58",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "113.05",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "113.05",
+        "surchargeTotalForEntireStay" : "18.58",
+        "totalPriceWithMandatoryFees" : "131.63",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "201324530",
+        "showResortFeeMessage" : false,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "131.63",
+        "ratePlanCode" : "209437862",
+        "checkoutPriceType" : "total",
+        "strikethroughPriceToShowUsers" : "333",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 263,
+              "bonus" : 263,
+              "total" : 526
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 263,
+              "bonus" : 263,
+              "total" : 526
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 263,
+              "bonus" : 263,
+              "total" : 526
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "332.50",
+            "rate" : "113.05"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "18.58",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "113",
+        "surchargesWithoutPropertyFeeForEntireStay" : "18.58",
+        "surchargesWithoutPropertyFee" : "18.58",
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "0.00",
+        "formattedTotalPriceWithMandatoryFees" : "$ 131.63",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "351",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "113.05",
+        "surcharges" : [
+          {
+            "amount" : "18.58",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "airportCode" : "SFO",
+      "highestPriceFromSurvey" : "333",
+      "structureType" : 1,
+      "locationDescription" : "Nob Hill",
+      "lowRate" : "113.05",
+      "hotelName" : "Calista Organic Hotel",
+      "isMobileExclusive" : false,
+      "omnitureAdDisplayedUrl" : "9416?AQB=1&v28=TravelAdImp|12671293|0|Test&c16=TravelAdImp|12671293|0|Test&events=event44&pe=lnk_o&pev2=APE:Sponsored%20listing%20impression&AQE=1",
+      "thumbnailUrl" : "/hotels/13000000/12680000/12671300/12671293/0a945c93_n.jpg",
+      "locationId" : "138629",
+      "eligibleSlots" : [
+        "HSR_A",
+        "HSR_AA",
+        "HSR_B",
+        "HSR_C"
+      ],
+      "notAvailableMessage" : "",
+      "sortIndex" : "11",
+      "isMemberDeal" : true,
+      "available" : true,
+      "hasFreeCancellation" : false,
+      "isPaymentChoiceAvailable" : false,
+      "hotelDescription" : "Located in Downtown San Francisco, this historic hotel is 1.2 mi (1.9 km) from Lombard Street and within 3 mi (5 km) of Ferry Building and Pier 39. Palace of Fine Arts and University of California San Francisco are also within 6 mi (10 km). Civic Center Station is 20 minutes by foot and Powell St. Station is 22 minutes.  Nob Hill",
+      "isSameDayDRR" : false,
+      "nonLocalizedName" : "Calista Organic Hotel",
+      "recommendationTotal" : "491",
+      "impressionTrackingUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdImpression?trackingData=Cmp-IU16gQxFt6bRGpt9lMXM+8Jn90rowvOtE8ahVw8NawgX+RkzsrYSFHjklvvIFfRr7458x9b+M28xG2dxdHGoOps1vGpTOnNk/9mr4Z+iQ0ekpONgtEguGEuq7i41pwcrsuwlGPu2UpKPVNPi2pFZ7WHSbyv4Z9EvNDJPbJaR9RLgxgdZ6JSkDmlO+SIxLlKyzpagOuFwCsCRY5KSn3DV2XM6uHqJOrS3ccc+tGDsHOJo+EvfHsRZ9yQbY9XREIxTRmvhaciTwpqJoeVaD7Rd/JM/jt29mdEc8g3jlRZDMGHxsomvHkCx0dFdC3vMfRWmogEtITrNEpWQNxtIBcDZvtfGLhFWGCIgjZkNBGDrtNbDLcQKPVgbb9eMnFYyPSycG3HFuh+NHhy8B81ekd5cQq/hIYMtT6N0XSKZF9oAe8+nNx1UyBug3eb3oEKddtTs+0Cq6j2twd+oVoGmpZeD0cqD3qkzopQh8pmolARxaaUsVYX+OxpmF/KxRhitvkXtt4KEVBwpl7kSW7ZkqUUZhaww1tQ6fY5p2NP2SMl0FsEL8XaDIPccelBDBadLLrwkghNh8duEimBFRlDzKPQU8HziXOOI3mv9VOi0wNUoxJj06f4h6fVqO+hjcugRv2UKIe2CEYpsXcDsJJYYdDdVYK1HkKdwp35XeSbec/wr5dqxpmfLy9SQvrvuoQ8Ycjwf1ryBIINnBvKWoLs/U1iUXRE5l1W0WOvmTqlX3SL/GbdPz+KgcIWJ0Kw1ZGKXhUCYjzOYN6APMRwnKZ7pr+xtesPwpQTjuqAMfnJJW4Xjpun8GmN2oOd3wAgpZdh3uZg7tkLOwUwKD1Ptwgx+1v3Six51wcie/cE1zkhP7wJ95lmb9+Stj+JjGGyIAXG6Zi3O7yHKoAklNjsaedJ+o3C089Fz/Ym5sSatGyeOQgFntxDhmMW7MXg8D/TkY6VPKrqI0Y6pCpKBEW3X9iMDS9fmZG18QTPHcfapowxieIa6SZd56/WJpAwdvKDA6m45Jq1R90NwC1svsvyNsLrYvV5dypqDsLFA0y8h+JVuPfTm+tKIJ4V8H1d2p93ZDkFF5Ats/PPWcDN4BGKWWf8wt59e0iZvQpCZrnd+rXwdv4u96BXffzw6X0BQaw==&rank=2&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "omnitureAdClickedUrl" : "9416?AQB=1&v28=TravelAdClick|12671293|0|Test&c16=TravelAdClick|12671293|0|Test&pe=lnk_o&pev1=D=url&pev2=Sponsored%20Listing%20Click&AQE=1"
+    },
+    {
+      "discountMessage" : "Private sale: save 10%",
+      "latitude" : "37.78681",
+      "isSponsoredListing" : true,
+      "fallbackImage" : "/hotels/1000000/10000/500/491/e8fe1aab_t.jpg",
+      "largeThumbnailUrl" : "/hotels/1000000/10000/500/491/beb649fc_d.jpg",
+      "proximityDistanceInKiloMeters" : "0.496",
+      "reviewTotal" : "6427",
+      "proximityDistanceInMiles" : "0.30826600372902424",
+      "hotelGuestRating" : "4.3",
+      "stateProvinceCode" : "CA",
+      "roomsLeftAtThisRate" : "5",
+      "distanceUnit" : "Miles",
+      "isDudley" : false,
+      "localizedHotelName" : "The Park Central San Francisco",
+      "rateCurrencyCode" : "USD",
+      "clickTrackingRedirectUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdClickRedirect?trackingData=Cmp-usxHuTu/cFtULXAxZsDZrkb5Ipu16h5E/T3oImnxW8LYpV1cFrvuqxlNohe1gMvYwR9HKsRgcw4qAROvOT9ninSMchESfLRIv0ztmSxFiPplFmkyyi3s5xwzOaawH/xigtQVK3ZDpjlHhwmYt9wTDt9aDoIqs2IgsOEJ6TAUJvGeY0Z2EDqMnqY6IQity8SleY3nN8zx/emzq7MnG/11bAQu9Fdxzr7MBCF6UUuEMCIHxdzTe7vuauc4pKMrRvFF+Fg53W/98JCQY2jkOr768jN3Zh4qMrba4CjVp/zobaEb22f6OSMHzK7aokWvAupj1KsnPdO5KrUJPx9Rp86qRvJKFHrJRUQGERLR7sMTQ2cCp2SD8VnbfaYCeZQakLKuHP1gHIQ4I4/RBktSaCqCskLnPvuGZ9p0nLOT9nsH6DprENxWZTuk0aQnxnDn18TDBOF2dVJfca9RM6UThMkVlR6sXBt94zYzEvQ5PCy37bR336HU6DZDm6YZ2okxYIdiJV8nndOc5ctNfsmCMjXo69lb9G1za3PWgiYNhcNEz75N5bEUWvpZe9qgY1q13tz0Du+x/j052PEC7yTmd8c8dS8teV8Loz7yav48Nkfa3fmaCcZiVpS7SSBbunx9WP+xBOysTOMv0db5iP2S11B6baUQLqccl68j+aKnhR6BpXWObSX9+FD0vjXcBksu7sgLW+dq6JKoF/ngGUoTfkL5qSbPe1F3dx0ARKXc76luPKQLoL/mexpoHe+FHjP5HxUgAI//rAUwKBQXpgV3GtdBeHt9BwZWtup3Xnc0IuDdKeDuB3aTeoh9GFEjCwpoplKEHnetiI7KkRoeGkgmiOKdBjX7DtuPrV3Xsx4nS6KbEPPNE/hu/KdBqcYt+g35oaZFLtWDmxr61y998ov2MCFDBYPOuB7vLJdyU7DOiYak2B1ySfg5heXGU9F+AN6yxGbIZTdVy/DuSCqMT1/ZfwlGpWkxubU9wPMuJhipdzKjUDipCiopkixPmHDeXn3T6kmAA6i9aRRC64KgBCnwRuCMx8Xr2ufiMt5MKJVumSekV+6+Ys+g9wVewdaxUsVwrgdjGgUCPlLKMeHQ4Fnpau9uuHd2AbTiRwdA7TivWS+RyZU=&rank=3&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&destinationUrl=[destinationUrl]&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "longitude" : "-122.40261",
+      "vip" : false,
+      "clickTrackingUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdClick?trackingData=Cmp-usxHuTu/cFtULXAxZsDZrkb5Ipu16h5E/T3oImnxW8LYpV1cFrvuqxlNohe1gMvYwR9HKsRgcw4qAROvOT9ninSMchESfLRIv0ztmSxFiPplFmkyyi3s5xwzOaawH/xigtQVK3ZDpjlHhwmYt9wTDt9aDoIqs2IgsOEJ6TAUJvGeY0Z2EDqMnqY6IQity8SleY3nN8zx/emzq7MnG/11bAQu9Fdxzr7MBCF6UUuEMCIHxdzTe7vuauc4pKMrRvFF+Fg53W/98JCQY2jkOr768jN3Zh4qMrba4CjVp/zobaEb22f6OSMHzK7aokWvAupj1KsnPdO5KrUJPx9Rp86qRvJKFHrJRUQGERLR7sMTQ2cCp2SD8VnbfaYCeZQakLKuHP1gHIQ4I4/RBktSaCqCskLnPvuGZ9p0nLOT9nsH6DprENxWZTuk0aQnxnDn18TDBOF2dVJfca9RM6UThMkVlR6sXBt94zYzEvQ5PCy37bR336HU6DZDm6YZ2okxYIdiJV8nndOc5ctNfsmCMjXo69lb9G1za3PWgiYNhcNEz75N5bEUWvpZe9qgY1q13tz0Du+x/j052PEC7yTmd8c8dS8teV8Loz7yav48Nkfa3fmaCcZiVpS7SSBbunx9WP+xBOysTOMv0db5iP2S11B6baUQLqccl68j+aKnhR6BpXWObSX9+FD0vjXcBksu7sgLW+dq6JKoF/ngGUoTfkL5qSbPe1F3dx0ARKXc76luPKQLoL/mexpoHe+FHjP5HxUgAI//rAUwKBQXpgV3GtdBeHt9BwZWtup3Xnc0IuDdKeDuB3aTeoh9GFEjCwpoplKEHnetiI7KkRoeGkgmiOKdBjX7DtuPrV3Xsx4nS6KbEPPNE/hu/KdBqcYt+g35oaZFLtWDmxr61y998ov2MCFDBYPOuB7vLJdyU7DOiYak2B1ySfg5heXGU9F+AN6yxGbIZTdVy/DuSCqMT1/ZfwlGpWkxubU9wPMuJhipdzKjUDipCiopkixPmHDeXn3T6kmAA6i9aRRC64KgBCnwRuCMx8Xr2ufiMt5MKJVumSekV+6+Ys+g9wVewdaxUsVwrgdjGgUCPlLKMeHQ4Fnpau9uuHd2AbTiRwdA7TivWS+RyZU=&rank=3&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "shortDiscountMessage" : "Save 10%",
+      "hotelAddress" : {
+        "firstAddressLine" : "50 3rd St",
+        "countryName" : "United States of America",
+        "countryAlpha3Code" : "USA",
+        "city" : "San Francisco",
+        "postalCode" : "94103"
+      },
+      "jsonHotelBrand" : {
+        "brandId" : "2200",
+        "brandName" : "Starwood other branded"
+      },
+      "didGetBackHighestPriceFromSurvey" : true,
+      "hotelStarRating" : "4.0",
+      "supplierType" : "MERCHANT",
+      "rateCurrencySymbol" : "$",
+      "hotelStarRatingCssClassName" : "4-0",
+      "percentRecommended" : "83",
+      "isDiscountRestrictedToCurrentSourceType" : false,
+      "isShowEtpChoice" : false,
+      "hotelId" : "491",
+      "structureName" : "HOTEL",
+      "lowRateInfo" : {
+        "priceAdjustments" : [
+
+        ],
+        "airAttached" : false,
+        "averageBaseRate" : "242.00",
+        "priceToShowUsers" : "218",
+        "discountPercent" : -10,
+        "dailyMandatoryFee" : "44.46",
+        "strikethroughPriceToShowUsersWithOutBurn" : "242",
+        "surchargeTotal" : "35.82",
+        "discountPercentWithBurn" : 0,
+        "maxNightlyRate" : "217.80",
+        "currencySymbol" : "$",
+        "resortFeeInclusion" : false,
+        "averageRate" : "217.80",
+        "surchargeTotalForEntireStay" : "35.82",
+        "totalPriceWithMandatoryFees" : "298.08",
+        "currencyCode" : "USD",
+        "roomTypeCode" : "212104244",
+        "showResortFeeMessage" : true,
+        "discountPercentWithOutBurn" : 0,
+        "total" : "253.62",
+        "ratePlanCode" : "234110066",
+        "checkoutPriceType" : "totalPriceWithMandatoryFees",
+        "strikethroughPriceToShowUsers" : "242",
+        "loyaltyInfo" : {
+          "earn" : {
+            "points" : {
+              "base" : 507,
+              "bonus" : 507,
+              "total" : 1014
+            }
+          },
+          "earnWithOutBurn" : {
+            "points" : {
+              "base" : 507,
+              "bonus" : 507,
+              "total" : 1014
+            }
+          },
+          "earnWithBurn" : {
+            "points" : {
+              "base" : 507,
+              "bonus" : 507,
+              "total" : 1014
+            }
+          },
+          "isBurnApplied" : false
+        },
+        "nightlyRatesPerRoom" : [
+          {
+            "promo" : "true",
+            "baseRate" : "242.00",
+            "rate" : "217.80"
+          }
+        ],
+        "surchargesForEntireStay" : [
+          {
+            "amount" : "35.82",
+            "type" : "TAX_ALL"
+          }
+        ],
+        "priceToShowUsersWithOutBurn" : "218",
+        "surchargesWithoutPropertyFeeForEntireStay" : "35.82",
+        "surchargesWithoutPropertyFee" : "35.82",
+        "mandatoryFees" : [
+          {
+            "feeName" : "Resort fee",
+            "amount" : "44.46"
+          }
+        ],
+        "userPriceType" : "PerNightRateNoTaxes",
+        "totalMandatoryFees" : "44.46",
+        "formattedTotalPriceWithMandatoryFees" : "$ 298.08",
+        "strikethroughPriceWithTaxesAndFeesToShowUsers" : "278",
+        "taxStatusType" : "ESTIMATED",
+        "nightlyRateTotal" : "217.80",
+        "surcharges" : [
+          {
+            "amount" : "35.82",
+            "type" : "TAX_ALL"
+          }
+        ]
+      },
+      "airportCode" : "SFO",
+      "highestPriceFromSurvey" : "296",
+      "structureType" : 1,
+      "locationDescription" : "South of Market",
+      "lowRate" : "217.80",
+      "hotelName" : "The Park Central San Francisco",
+      "isMobileExclusive" : false,
+      "omnitureAdDisplayedUrl" : "5885?AQB=1&v28=TravelAdImp|491|0|Test&c16=TravelAdImp|491|0|Test&events=event44&pe=lnk_o&pev2=APE:Sponsored%20listing%20impression&AQE=1",
+      "thumbnailUrl" : "/hotels/1000000/10000/500/491/beb649fc_n.jpg",
+      "locationId" : "160166",
+      "eligibleSlots" : [
+        "HSR_A",
+        "HSR_AA",
+        "HSR_B",
+        "HSR_C"
+      ],
+      "notAvailableMessage" : "",
+      "sortIndex" : "12",
+      "isMemberDeal" : true,
+      "available" : true,
+      "hasFreeCancellation" : false,
+      "isPaymentChoiceAvailable" : false,
+      "hotelDescription" : "Located in the heart of the South of Market district (SoMa), The Park Central San Francisco is across from Yerba Buena Gardens and close to the San Francisco Museum of Modern Art, the Ferry Building, Moscone Center, Union Square, Financial District, and Chinatown. The area also offers many restaurants and nightlife. South of Market",
+      "isSameDayDRR" : false,
+      "nonLocalizedName" : "The Park Central San Francisco",
+      "recommendationTotal" : "5318",
+      "impressionTrackingUrl" : "https://travelads.koddi.com/TravelAdsService/v4/Hotels/TravelAdImpression?trackingData=Cmp-usxHuTu/cFtULXAxZsDZrkb5Ipu16h5E/T3oImnxW8LYpV1cFrvuqxlNohe1gMvYwR9HKsRgcw4qAROvOT9ninSMchESfLRIv0ztmSxFiPplFmkyyi3s5xwzOaawH/xigtQVK3ZDpjlHhwmYt9wTDt9aDoIqs2IgsOEJ6TAUJvGeY0Z2EDqMnqY6IQity8SleY3nN8zx/emzq7MnG/11bAQu9Fdxzr7MBCF6UUuEMCIHxdzTe7vuauc4pKMrRvFF+Fg53W/98JCQY2jkOr768jN3Zh4qMrba4CjVp/zobaEb22f6OSMHzK7aokWvAupj1KsnPdO5KrUJPx9Rp86qRvJKFHrJRUQGERLR7sMTQ2cCp2SD8VnbfaYCeZQakLKuHP1gHIQ4I4/RBktSaCqCskLnPvuGZ9p0nLOT9nsH6DprENxWZTuk0aQnxnDn18TDBOF2dVJfca9RM6UThMkVlR6sXBt94zYzEvQ5PCy37bR336HU6DZDm6YZ2okxYIdiJV8nndOc5ctNfsmCMjXo69lb9G1za3PWgiYNhcNEz75N5bEUWvpZe9qgY1q13tz0Du+x/j052PEC7yTmd8c8dS8teV8Loz7yav48Nkfa3fmaCcZiVpS7SSBbunx9WP+xBOysTOMv0db5iP2S11B6baUQLqccl68j+aKnhR6BpXWObSX9+FD0vjXcBksu7sgLW+dq6JKoF/ngGUoTfkL5qSbPe1F3dx0ARKXc76luPKQLoL/mexpoHe+FHjP5HxUgAI//rAUwKBQXpgV3GtdBeHt9BwZWtup3Xnc0IuDdKeDuB3aTeoh9GFEjCwpoplKEHnetiI7KkRoeGkgmiOKdBjX7DtuPrV3Xsx4nS6KbEPPNE/hu/KdBqcYt+g35oaZFLtWDmxr61y998ov2MCFDBYPOuB7vLJdyU7DOiYak2B1ySfg5heXGU9F+AN6yxGbIZTdVy/DuSCqMT1/ZfwlGpWkxubU9wPMuJhipdzKjUDipCiopkixPmHDeXn3T6kmAA6i9aRRC64KgBCnwRuCMx8Xr2ufiMt5MKJVumSekV+6+Ys+g9wVewdaxUsVwrgdjGgUCPlLKMeHQ4Fnpau9uuHd2AbTiRwdA7TivWS+RyZU=&rank=3&testVersionOverride=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1&candidateHmGuid=&beaconIssued=2019-04-19T16:55:59&slots=[slots]&position=[position]",
+      "omnitureAdClickedUrl" : "5885?AQB=1&v28=TravelAdClick|491|0|Test&c16=TravelAdClick|491|0|Test&pe=lnk_o&pev1=D=url&pev2=Sponsored%20Listing%20Click&AQE=1"
+    }
+  ],
+  "activityId" : "9f26bf11-1c5b-4262-a8d5-ad80f89e2a5b",
+  "travelAdsList" : [
+
+  ],
+  "travelAdsSlotsConfiguration" : {
+
+  },
+  "pageViewBeaconPixelUrl" : "https://beam.koddi.com/travel?action=pageview&programId=1&domain=www.expedia.com&culture=en-US&publisher=expedia&pageName=&rooms=1&destRegionId=178305&publisherUserGuid=bbd8325e-3d93-48da-85f7-2beb6c2a2dbf&userIP=216.251.112.134&userAgent=ExpediaBookings%2F3368+CFNetwork%2F975.0.3+Darwin%2F18.2.0&checkIn=2019-04-19&checkOut=2019-04-20&hotelIds=444672,23406,1110,12493,21073,10266,49777,5338,23395,27110513,6666,12671293,491&adults=1&children=0&deviceType=App-Phone&expediaPageName=page.mobile.MobileLPASHotelSearchController&testVersion=9662.36494.1%2C13487.51625.0%2C14567.55218.1%2C14828.71760.3%2C11433.82360.1%2C27477.75766.1&tac=true",
+  "pageInput" : {
+    "numRooms" : 1,
+    "filterUnavailableHotelsRequested" : false
+  },
+  "pageData" : {
+    "priceOptions" : [
+      {
+        "maxPrice" : "75",
+        "count" : 15,
+        "minPrice" : "0"
+      },
+      {
+        "maxPrice" : "124",
+        "count" : 122,
+        "minPrice" : "75"
+      },
+      {
+        "maxPrice" : "199",
+        "count" : 131,
+        "minPrice" : "125"
+      },
+      {
+        "maxPrice" : "299",
+        "count" : 26,
+        "minPrice" : "200"
+      },
+      {
+        "maxPrice" : "0",
+        "count" : 9,
+        "minPrice" : "300"
+      }
+    ],
+    "filteredSearchMatchedNoHotels" : false,
+    "regionList" : [
+      {
+        "id" : 178305,
+        "name" : "San Francisco (and vicinity)"
+      },
+      {
+        "id" : 800129,
+        "name" : "Union Square"
+      },
+      {
+        "id" : 800128,
+        "name" : "Fisherman's Wharf"
+      },
+      {
+        "id" : 6151902,
+        "name" : "Downtown San Francisco"
+      },
+      {
+        "id" : 6056710,
+        "name" : "Financial District"
+      },
+      {
+        "id" : 138972,
+        "name" : "North Beach"
+      },
+      {
+        "id" : 138629,
+        "name" : "Nob Hill"
+      },
+      {
+        "id" : 130032,
+        "name" : "Marina District"
+      },
+      {
+        "id" : 160166,
+        "name" : "South of Market"
+      },
+      {
+        "id" : 134035,
+        "name" : "Mission District"
+      },
+      {
+        "id" : 6151730,
+        "name" : "Japantown"
+      },
+      {
+        "id" : 6004910,
+        "name" : "Chinatown"
+      },
+      {
+        "id" : 179363,
+        "name" : "Castro District"
+      },
+      {
+        "id" : 6005901,
+        "name" : "Civic Center"
+      },
+      {
+        "id" : 6155698,
+        "name" : "Cow Hollow"
+      },
+      {
+        "id" : 142901,
+        "name" : "Pacific Heights"
+      },
+      {
+        "id" : 111752,
+        "name" : "Haight-Ashbury"
+      },
+      {
+        "id" : 163838,
+        "name" : "Sunset District"
+      },
+      {
+        "id" : 6254410,
+        "name" : "East Palo Alto"
+      },
+      {
+        "id" : 6203136,
+        "name" : "Tenderloin"
+      },
+      {
+        "id" : 6155699,
+        "name" : "Hayes Valley"
+      },
+      {
+        "id" : 173536,
+        "name" : "Western Addition"
+      },
+      {
+        "id" : 151159,
+        "name" : "Richmond District"
+      },
+      {
+        "id" : 179364,
+        "name" : "Woodside"
+      },
+      {
+        "id" : 77439,
+        "name" : "Bayview"
+      },
+      {
+        "id" : 6151869,
+        "name" : "Theater District"
+      }
+    ],
+    "deepLinkUrl" : "https://www.expedia.com/San-Francisco-Hotels.d178305.Travel-Guide-Hotels",
+    "availableHotelCount" : 303,
+    "starOptions" : [
+      {
+        "count" : 0,
+        "starRating" : 0
+      },
+      {
+        "count" : 0,
+        "starRating" : 5
+      },
+      {
+        "count" : 9,
+        "starRating" : 10
+      },
+      {
+        "count" : 0,
+        "starRating" : 15
+      },
+      {
+        "count" : 188,
+        "starRating" : 20
+      },
+      {
+        "count" : 0,
+        "starRating" : 25
+      },
+      {
+        "count" : 126,
+        "starRating" : 30
+      },
+      {
+        "count" : 0,
+        "starRating" : 35
+      },
+      {
+        "count" : 66,
+        "starRating" : 40
+      },
+      {
+        "count" : 0,
+        "starRating" : 45
+      },
+      {
+        "count" : 9,
+        "starRating" : 50
+      }
+    ],
+    "totalHotelCount" : 420,
+    "hotelAmenityList" : {
+      "amenityOptionList" : [
+        {
+          "id" : 2112,
+          "sequenceId" : 0,
+          "count" : 2,
+          "name" : "casinoAmenity",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 66,
+          "sequenceId" : 0,
+          "count" : 57,
+          "name" : "freeAirportTransportation",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 69,
+          "sequenceId" : 0,
+          "count" : 10,
+          "name" : "babySittingService",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 71,
+          "sequenceId" : 0,
+          "count" : 1,
+          "name" : "childrenClub",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 7,
+          "sequenceId" : 0,
+          "count" : 69,
+          "name" : "swimmingPool",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 72,
+          "sequenceId" : 0,
+          "count" : 3,
+          "name" : "childCare",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 9,
+          "sequenceId" : 0,
+          "count" : 125,
+          "name" : "restaurantInHotel",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 11,
+          "sequenceId" : 0,
+          "count" : 157,
+          "name" : "fitnessEquipment",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 12,
+          "sequenceId" : 0,
+          "count" : 172,
+          "name" : "businessServices",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 13,
+          "sequenceId" : 0,
+          "count" : 95,
+          "name" : "roomServices",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 14,
+          "sequenceId" : 0,
+          "count" : 149,
+          "name" : "freeParking",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 15,
+          "sequenceId" : 0,
+          "count" : 11,
+          "name" : "spaService",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 16,
+          "sequenceId" : 0,
+          "count" : 154,
+          "name" : "freeBreakfast",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 17,
+          "sequenceId" : 0,
+          "count" : 110,
+          "name" : "petsAllowed",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 18,
+          "sequenceId" : 0,
+          "count" : 173,
+          "name" : "freeNewsPaper",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 19,
+          "sequenceId" : 0,
+          "count" : 396,
+          "name" : "highSpeedInternet",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 2070,
+          "sequenceId" : 0,
+          "count" : 173,
+          "name" : "laundryService",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 26,
+          "sequenceId" : 0,
+          "count" : 292,
+          "name" : "hairDryer",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 27,
+          "sequenceId" : 0,
+          "count" : 251,
+          "name" : "airConditioning",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 2158,
+          "sequenceId" : 0,
+          "count" : 42,
+          "name" : "kitchenAmenity",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 369,
+          "sequenceId" : 0,
+          "count" : 123,
+          "name" : "laundryFacilities",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 312,
+          "sequenceId" : 0,
+          "count" : 10,
+          "name" : "kitchenette",
+          "selected" : false,
+          "linkedFilter" : ""
+        }
+      ],
+      "accessibilityOptionList" : [
+        {
+          "id" : 58,
+          "sequenceId" : 0,
+          "count" : 233,
+          "name" : "accessibleBathroom",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 62,
+          "sequenceId" : 0,
+          "count" : 222,
+          "name" : "inRoomAccessibility",
+          "selected" : false,
+          "linkedFilter" : ""
+        },
+        {
+          "id" : 63,
+          "sequenceId" : 0,
+          "count" : 184,
+          "name" : "rollInShower",
+          "selected" : false,
+          "linkedFilter" : ""
+        }
+      ],
+      "showAccessibilityOptions" : true
+    }
+  }
+}
